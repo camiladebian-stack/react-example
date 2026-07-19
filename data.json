@@ -1,0 +1,100 @@
+{
+  "poems": [
+    {
+      "id": "poem-1",
+      "title": "Luz de tarde",
+      "date": "12 de Julio, 2026",
+      "tag": "para vos",
+      "content": "Tenés esa manera de mirar\ncomo si el día no se quisiera ir,\ndejando un reflejo tibio,\nun rastro de sol antes de dormir.\n\nNo es el fuego que todo lo quema,\nsino un calor que se queda, despacio,\nun brillo que desarma las sombras\ny llena de calma el espacio.",
+      "audioUrl": "/uploads/recording-poem-1-1784399065880.webm",
+      "isVoiceRecorded": true
+    },
+    {
+      "id": "poem-2",
+      "title": "Compás en el aire",
+      "date": "15 de Julio, 2026",
+      "tag": "sobre vos",
+      "content": "Un giro, casi sin tocar el suelo,\ncomo si el viento te siguiera el juego,\ndibujás una línea en el aire,\nun ritmo callado, un destello nuevo.\n\nMe gusta verte encontrar la música\nen el silencio de cada rincón,\nllevar la alegría como bandera,\ncon la ligereza de una canción.",
+      "audioUrl": "",
+      "isVoiceRecorded": false
+    },
+    {
+      "id": "poem-3",
+      "title": "Construir de a poco",
+      "date": "18 de Julio, 2026",
+      "tag": "todavía no dicho",
+      "content": "Apenas un saludo, un cruce de palabras,\nun mapa secreto que empieza a nacer.\nNo hay prisa por llegar a ninguna parte,\nel camino mismo es lo que quiero ver.\n\nUn espacio de a dos que se va llenando\nde risas cortas y de días quietos,\ndonde tus pasos alegres y los míos\nvan revelando todos los secretos.",
+      "audioUrl": "",
+      "isVoiceRecorded": false
+    }
+  ],
+  "playlists": {
+    "mi": "",
+    "su": "",
+    "nuestra": "https://open.spotify.com/embed/playlist/4p9e5biQ6B8O2obwHG6Gwf?utm_source=generator"
+  },
+  "wishlist": [
+    {
+      "id": "wish-1",
+      "title": "Interestelar (Verla de noche con chocolates)",
+      "category": "PELÍCULAS",
+      "addedBy": "Él",
+      "status": "algún día",
+      "createdAt": "2026-07-18T10:00:00Z"
+    },
+    {
+      "id": "wish-2",
+      "title": "Stardew Valley (Crear una granja juntos)",
+      "category": "JUEGOS",
+      "addedBy": "Ella",
+      "status": "tenemos que hacerlo",
+      "createdAt": "2026-07-18T10:05:00Z"
+    },
+    {
+      "id": "wish-3",
+      "title": "It Takes Two (Pasarnos el juego cooperativo)",
+      "category": "JUEGOS",
+      "addedBy": "Él",
+      "status": "algún día",
+      "createdAt": "2026-07-18T10:10:00Z"
+    },
+    {
+      "id": "wish-4",
+      "title": "El Viaje de Chihiro (Noche de Ghibli)",
+      "category": "PELÍCULAS",
+      "addedBy": "Ella",
+      "status": "tenemos que hacerlo",
+      "createdAt": "2026-07-18T10:15:00Z"
+    },
+    {
+      "id": "wish-5",
+      "title": "Tomar un café en la cafetería llena de plantas que vimos",
+      "category": "OTRAS COSAS",
+      "addedBy": "Él",
+      "status": "en progreso",
+      "createdAt": "2026-07-18T10:20:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "id": "obs-1",
+      "content": "Me gusta lo alegre que sos. Tenés una risa que ilumina cualquier conversación.",
+      "date": "12 de Julio, 2026"
+    },
+    {
+      "id": "obs-2",
+      "content": "Me gusta escucharte hablar de danza árabe, se nota en tus ojos cómo lo disfrutás.",
+      "date": "14 de Julio, 2026"
+    },
+    {
+      "id": "obs-3",
+      "content": "Todavía hay muchas cosas sobre vos que no conozco, pero me encanta descubrirlas de a poco.",
+      "date": "16 de Julio, 2026"
+    },
+    {
+      "id": "obs-4",
+      "content": "Ese gesto espontáneo que hacés con las manos cuando te entusiasmás contando algo.",
+      "date": "18 de Julio, 2026"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "entities": {
+    "appData": {
+      "title": "AppData",
+      "description": "App state representing the shared space data including poems, playlists, wishlist, and observations",
+      "type": "object",
+      "properties": {
+        "poems": {
+          "type": "array",
+          "description": "List of shared poems"
+        },
+        "playlists": {
+          "type": "object",
+          "description": "Shared Spotify playlists"
+        },
+        "wishlist": {
+          "type": "array",
+          "description": "Shared bucket list/wishlist items"
+        },
+        "observations": {
+          "type": "array",
+          "description": "Shared thoughts and observations"
+        }
+      }
+    }
+  },
+  "firestore": {
+    "app/data": {
+      "schema": "appData",
+      "description": "The main dynamic storage document for the application state"
+    }
+  }
+}

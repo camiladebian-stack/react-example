@@ -1,0 +1,6 @@
+{
+  "name": "Para Vos",
+  "description": "Un pequeño espacio digital íntimo y compartido para guardar poemas, música, planes y pequeñas cosas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
